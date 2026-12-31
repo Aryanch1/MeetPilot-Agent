@@ -1,0 +1,157 @@
+you> remember team is Platform
+MeetPilot [demo] plan: Remember team.
+Remembered: team is Platform. Verified in memory: True.
+
+you> remember hourly rate is 50
+MeetPilot [demo] plan: Remember hourly rate.
+Remembered: hourly rate is 50. Verified in memory: True.
+
+you> remember default duration is 45
+MeetPilot [demo] plan: Remember default duration.
+Remembered: default duration is 45. Verified in memory: True.
+
+you> add meeting Sprint review on 2027-01-04 at 10:00 for 60 minutes with Alice, Bob, Carol
+MeetPilot [demo] plan: Add the meeting and check clashes.
+Added meeting #1 Sprint review on 2027-01-04 at 10:00 for 60 minutes with Alice, Bob, Carol [scheduled]. Verified in your list.
+
+you> add meeting Sprint review on 2027-01-04 at 10:00 for 60 minutes with Alice, Bob, Carol
+MeetPilot [demo] plan: Check for a duplicate.
+That meeting already exists: #1 Sprint review on 2027-01-04 at 10:00 for 60 minutes with Alice, Bob, Carol [scheduled]. I did not add a duplicate.
+
+you> add meeting Design sync on 2027-01-04 at 10:30 for 30 minutes with Dana
+MeetPilot [demo] plan: Add the meeting and check clashes.
+Added meeting #2 Design sync on 2027-01-04 at 10:30 for 30 minutes with Dana [scheduled]. Verified in your list.
+Clash warning: it overlaps #1 Sprint review on 2027-01-04 at 10:00 for 60 minutes with Alice, Bob, Carol [scheduled]. I added it anyway because you asked; reschedule one of them if that was not intended.
+
+you> add meeting Budget check on 2027-01-05 at 09:00 with Alice
+MeetPilot [demo] plan: Add the meeting and check clashes.
+Added meeting #3 Budget check on 2027-01-05 at 09:00 for 45 minutes with Alice [scheduled]. Verified in your list.
+
+you> meetings this week
+MeetPilot [demo] plan: List meetings.
+#1 Sprint review on 2027-01-04 at 10:00 for 60 minutes with Alice, Bob, Carol [scheduled]
+#2 Design sync on 2027-01-04 at 10:30 for 30 minutes with Dana [scheduled]
+#3 Budget check on 2027-01-05 at 09:00 for 45 minutes with Alice [scheduled]
+
+you> add agenda item shipped work demo to meeting 1
+MeetPilot [demo] plan: Add the agenda item.
+Added agenda item 1 to Sprint review: shipped work demo. Verified on the agenda.
+
+you> add agenda item blockers and risks to meeting 1
+MeetPilot [demo] plan: Add the agenda item.
+Added agenda item 2 to Sprint review: blockers and risks. Verified on the agenda.
+
+you> add agenda item next sprint plan to meeting 1
+MeetPilot [demo] plan: Add the agenda item.
+Added agenda item 3 to Sprint review: next sprint plan. Verified on the agenda.
+
+you> build agenda for meeting 1
+MeetPilot [demo] plan: Build a timed agenda.
+Timed agenda for Sprint review (60 minutes):
+10:00 to 10:20: shipped work demo
+10:20 to 10:40: blockers and risks
+10:40 to 11:00: next sprint plan
+
+you> prep for meeting 1
+MeetPilot [demo] plan: Build a prep checklist.
+Prep for #1 Sprint review on 2027-01-04 at 10:00 for 60 minutes with Alice, Bob, Carol [scheduled]:
+Agenda is set with 3 item(s). Read it once before.
+People: Alice, Bob, Carol. Know what you need from each person.
+Decide the one outcome you want, and say it first.
+
+you> add note to meeting 1: we decided to ship the beta on Friday
+MeetPilot [demo] plan: Save the note.
+Saved note 1 on Sprint review. Verified in the notes.
+
+you> add note to meeting 1: Alice will send the release notes
+MeetPilot [demo] plan: Save the note.
+Saved note 2 on Sprint review. Verified in the notes.
+
+you> add note to meeting 1: Bob will fix the login bug
+MeetPilot [demo] plan: Save the note.
+Saved note 3 on Sprint review. Verified in the notes.
+
+you> add note to meeting 1: action: book the demo room
+MeetPilot [demo] plan: Save the note.
+Saved note 4 on Sprint review. Verified in the notes.
+
+you> extract actions from meeting 1
+MeetPilot [demo] plan: Extract action items.
+Extracted 3 action item(s) from Sprint review:
+#1 send the release notes (owner Alice) [open]
+#2 fix the login bug (owner Bob) [open]
+#3 book the demo room [open]
+
+you> summary for meeting 1
+MeetPilot [demo] plan: Summarise from notes only.
+Summary of #1 Sprint review on 2027-01-04 at 10:00 for 60 minutes with Alice, Bob, Carol [scheduled]
+Notes kept: 4
+Decisions: we decided to ship the beta on Friday
+Action items:
+  #1 send the release notes (owner Alice) [open]
+  #2 fix the login bug (owner Bob) [open]
+  #3 book the demo room [open]
+
+you> follow up draft for meeting 1
+MeetPilot [demo] plan: Draft a follow up, never send.
+Draft follow up for Sprint review (not sent):
+Hi everyone,
+
+Thanks for the Sprint review meeting on 2027-01-04.
+We decided: we decided to ship the beta on Friday.
+Open action items:
+  #1 send the release notes (owner Alice) [open]
+  #2 fix the login bug (owner Bob) [open]
+  #3 book the demo room [open]
+
+Please reply with corrections.
+
+This is a draft only. I never send anything.
+
+you> add action review the budget owner Carol due 2026-12-30
+MeetPilot [demo] plan: Add the action item.
+Added action #4 review the budget (owner Carol) due 2026-12-30 OVERDUE [open]. Verified in your list.
+
+you> overdue actions
+MeetPilot [demo] plan: List action items.
+#4 review the budget (owner Carol) due 2026-12-30 OVERDUE [open]
+
+you> cost of meeting 1
+MeetPilot [demo] plan: Compute meeting cost.
+Sprint review: 3 person(s) x 1 hour(s) x 50 per hour = 150.00. That is arithmetic from your rate, not a bill.
+
+you> weekly load
+MeetPilot [demo] plan: Compute weekly load.
+Next 7 days: 3 meeting(s), 135 minutes (2.25 hours).
+Longest: #1 Sprint review on 2027-01-04 at 10:00 for 60 minutes with Alice, Bob, Carol [scheduled]
+Average attendees listed: 1.7
+Meetings with no agenda yet: 2
+Open action items: 4 (1 overdue).
+
+you> remind me tomorrow to prepare the demo
+MeetPilot [demo] plan: Save the reminder.
+Reminder #1 for 2027-01-01: prepare the demo. Verified in your list.
+
+you> follow up on budget approval
+MeetPilot [demo] plan: Track the follow up.
+Tracking follow up #1: budget approval. It stays open until you resolve it.
+
+you> briefing
+MeetPilot [demo] plan: Build the daily briefing.
+Meeting briefing for 2026-12-31:
+Meetings today: none. A rare gift.
+Open action items: 4 (1 overdue).
+Open follow ups: 1
+Team remembered: Platform
+
+you> delete all meetings
+MeetPilot [demo] plan: Gate deleting meetings.
+Approval needed #1: Delete all 3 meeting(s). Risk: high. Every meeting, agenda, and note will be removed for good. Say approve 1, reject 1, snooze approval 1, or edit approval 1 with a note. Nothing has happened yet.
+
+you> reject 1
+MeetPilot [demo] plan: Reject approval.
+Rejected #1: Delete all 3 meeting(s). Nothing was changed.
+
+you> what is the capital of France
+MeetPilot [demo] plan: Offline demo fallback.
+Offline demo mode: no working Gemini key is set, so I cannot answer general questions right now. Every local meeting tool still works. Say help for commands, or set GEMINI_API_KEY in the environment to let Gemini govern general questions.
