@@ -1,0 +1,27 @@
+Title: I Built MeetPilot, a Meeting Assistant That Refuses to Send Anything for Me
+
+Subtitle: Meetings, agendas, notes and action items in plain words. It warns me before I double book myself and it never pretends it emailed anyone.
+
+Body:
+
+Most meetings do not fail in the room. They fail before and after. Before, there is no agenda and two calls sit on top of each other. After, the decisions live in somebody's notebook and the action items quietly die.
+
+So today I built MeetPilot, a meeting assistant I talk to in plain words. I tell it about a meeting the way I would tell a person. It keeps the meeting, checks for clashes, and warns me the moment a new meeting overlaps one I already have. When I accidentally add the same meeting twice, it refuses the duplicate instead of nodding along.
+
+The agenda is where it earns its keep. I add agenda items in plain sentences and MeetPilot splits the meeting duration across them with real clock times. A sixty minute meeting with three topics becomes three honest twenty minute blocks. If I have no agenda yet, it says so and offers a starter structure, clearly labelled, instead of dressing up nothing as a plan.
+
+After the meeting I save my notes on it. MeetPilot reads only what I wrote. It pulls out the decisions it can actually see in my words and extracts action items from lines where a person commits to something. It never invents an owner. It never invents a task. If the notes hold nothing, it tells me nothing is there.
+
+It also shows me the bill nobody sends. I give it my own hourly rate and it does the simple maths on people and minutes. Three people for one hour at my rate is a real number, and seeing it changes how I feel about a meeting with no agenda. My weekly load view counts the meetings, the total minutes, the longest one, and how many still have no agenda at all.
+
+The follow up is a draft, always. MeetPilot writes it from the recorded decisions and open actions and marks it not sent. Sending stays my job, in my voice, after I read it. The same honesty runs through the whole agent. Cancelling a meeting cancels it locally and says plainly that nobody was notified. Deleting everything needs my approval first, with the risk and the consequence written out, and the request expires if I ignore it.
+
+Under the hood it is a Python engine for the desktop with a Windows exe, an Expo app for Android and web, and Gemini answering general questions when a key is present. Without a key it says it is in offline demo mode and every local tool keeps working. Thirty two Python tests and eighteen JavaScript tests pass, and a thirty command trial session runs clean.
+
+The honest learning from today is small and useful. A meeting tool should not try to be clever about people. It should be exact about time, honest about what was decided, and silent about everything it cannot prove. That is the whole design.
+
+MeetPilot is open source under the MIT license. You can read the code, run the tests, and try the trial session yourself here: https://github.com/Aryanch1/MeetPilot-Agent
+
+What is the one meeting habit you wish a tool would fix for you? Tell me in the comments. I read every suggestion and I build in public every day.
+
+Follow and subscribe for more. Your support helps us bring you more videos every day.
